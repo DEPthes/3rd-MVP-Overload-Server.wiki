@@ -7,7 +7,7 @@
 
 ## 02 문서
 
-### UseCase
+### [UseCase](https://github.com/DEPthes/3rd-MVP-Overload-Server/wiki/UseCase)
 
 
 
